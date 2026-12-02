@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Muruga Perumal P 👋
 
-<!--
-**mur-mur806/mur-mur806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science and Engineering student at Saveetha Engineering College, passionate about exploring Artificial Intelligence, Generative AI, Cloud Computing, and Software Development. I enjoy building practical applications, experimenting with emerging technologies, and continuously improving my technical and problem-solving skills. I have experience working with Python, Java, C, React.js, and AI-powered applications. I am also interested in cloud technologies and have earned the Oracle Cloud Infrastructure Certified Foundations Associate certification. I believe in continuous learning and turning ideas into real-world solutions.
 
-Here are some ideas to get you started:
+### Technical Interests
+- Programming: Python, Java, C
+- Artificial Intelligence & Machine Learning
+- Generative AI & Retrieval-Augmented Generation (RAG)
+- Cloud Computing (Oracle Cloud & AWS)
+- Web Development & Backend Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Certifications
+- Oracle Cloud Infrastructure Certified Foundations Associate
+
+### Connect with Me
+https://github.com/mur-mur806
