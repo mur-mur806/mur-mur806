@@ -14,3 +14,6 @@ I am a Computer Science and Engineering student at Saveetha Engineering College,
 
 ### Connect with Me
 https://github.com/mur-mur806
+
+### Linkedin
+https://www.linkedin.com/in/muruga-perumal-2996b0370/
